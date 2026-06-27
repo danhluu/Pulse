@@ -1,0 +1,11 @@
+F:\NDL\Hackathon\Pulse\src\Pulse.Core\bin\Debug\net8.0\Pulse.Core.deps.json
+F:\NDL\Hackathon\Pulse\src\Pulse.Core\bin\Debug\net8.0\Pulse.Core.dll
+F:\NDL\Hackathon\Pulse\src\Pulse.Core\bin\Debug\net8.0\Pulse.Core.pdb
+F:\NDL\Hackathon\Pulse\src\Pulse.Core\obj\Debug\net8.0\Pulse.Core.GeneratedMSBuildEditorConfig.editorconfig
+F:\NDL\Hackathon\Pulse\src\Pulse.Core\obj\Debug\net8.0\Pulse.Core.AssemblyInfoInputs.cache
+F:\NDL\Hackathon\Pulse\src\Pulse.Core\obj\Debug\net8.0\Pulse.Core.AssemblyInfo.cs
+F:\NDL\Hackathon\Pulse\src\Pulse.Core\obj\Debug\net8.0\Pulse.Core.csproj.CoreCompileInputs.cache
+F:\NDL\Hackathon\Pulse\src\Pulse.Core\obj\Debug\net8.0\Pulse.Core.dll
+F:\NDL\Hackathon\Pulse\src\Pulse.Core\obj\Debug\net8.0\refint\Pulse.Core.dll
+F:\NDL\Hackathon\Pulse\src\Pulse.Core\obj\Debug\net8.0\Pulse.Core.pdb
+F:\NDL\Hackathon\Pulse\src\Pulse.Core\obj\Debug\net8.0\ref\Pulse.Core.dll

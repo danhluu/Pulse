@@ -1,0 +1,17 @@
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\bin\Debug\net8.0\Pulse.Infrastructure.deps.json
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\bin\Debug\net8.0\Pulse.Infrastructure.runtimeconfig.json
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\bin\Debug\net8.0\Pulse.Infrastructure.dll
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\bin\Debug\net8.0\Pulse.Infrastructure.pdb
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\bin\Debug\net8.0\Pulse.Core.dll
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\bin\Debug\net8.0\Pulse.Core.pdb
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\obj\Debug\net8.0\Pulse.Infrastructure.csproj.AssemblyReference.cache
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\obj\Debug\net8.0\Pulse.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\obj\Debug\net8.0\Pulse.Infrastructure.AssemblyInfoInputs.cache
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\obj\Debug\net8.0\Pulse.Infrastructure.AssemblyInfo.cs
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\obj\Debug\net8.0\Pulse.Infrastructure.csproj.CoreCompileInputs.cache
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\obj\Debug\net8.0\Pulse.In.00F787FB.Up2Date
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\obj\Debug\net8.0\Pulse.Infrastructure.dll
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\obj\Debug\net8.0\refint\Pulse.Infrastructure.dll
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\obj\Debug\net8.0\Pulse.Infrastructure.pdb
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\obj\Debug\net8.0\Pulse.Infrastructure.genruntimeconfig.cache
+F:\NDL\Hackathon\Pulse\src\Pulse.Infrastructure\obj\Debug\net8.0\ref\Pulse.Infrastructure.dll

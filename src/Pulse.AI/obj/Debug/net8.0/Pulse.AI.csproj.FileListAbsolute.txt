@@ -1,0 +1,15 @@
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\obj\Debug\net8.0\Pulse.AI.csproj.AssemblyReference.cache
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\obj\Debug\net8.0\Pulse.AI.GeneratedMSBuildEditorConfig.editorconfig
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\obj\Debug\net8.0\Pulse.AI.AssemblyInfoInputs.cache
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\obj\Debug\net8.0\Pulse.AI.AssemblyInfo.cs
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\obj\Debug\net8.0\Pulse.AI.csproj.CoreCompileInputs.cache
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\bin\Debug\net8.0\Pulse.AI.deps.json
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\bin\Debug\net8.0\Pulse.AI.dll
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\bin\Debug\net8.0\Pulse.AI.pdb
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\bin\Debug\net8.0\Pulse.Core.dll
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\bin\Debug\net8.0\Pulse.Core.pdb
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\obj\Debug\net8.0\Pulse.AI.csproj.Up2Date
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\obj\Debug\net8.0\Pulse.AI.dll
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\obj\Debug\net8.0\refint\Pulse.AI.dll
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\obj\Debug\net8.0\Pulse.AI.pdb
+F:\NDL\Hackathon\Pulse\src\Pulse.AI\obj\Debug\net8.0\ref\Pulse.AI.dll
